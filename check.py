@@ -81,7 +81,11 @@ def check(ctx, url):
     pg = ctx.new_page()
     try:
         pg.goto(url, timeout=60000)
-        pg.wait_for_timeout(6000)
+        pg.wait_for_timeout(5000)
+        # Scroll to the bottom a few times to trigger any lazy-loaded quests
+        for _ in range(4):
+            pg.mouse.wheel(0, 2000)
+            pg.wait_for_timeout(1500)
         raw_lines = [l.strip() for l in pg.inner_text("body").splitlines() if len(l.strip()) > 3]
     except Exception as e:
         print("Failed:", url, e)
