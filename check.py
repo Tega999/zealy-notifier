@@ -9,7 +9,7 @@ except Exception:
     data = {}
 
 LOOP_SECONDS = 270
-EVERY = 20
+EVERY = 15
 start = time.time()
 
 STATIC_JUNK = {
@@ -33,7 +33,7 @@ AD_KEYWORDS = [
     "trade $", "win a share", "win daily prizes", "climb the volume",
     "climb the leaderboard", "deposit, play originals",
     "connect your gate account", "zaps", "2up", "gate account",
-    "play originals & complete quests",
+    "play originals & complete quests", "generate profits in bitcoin",
 ]
 
 ERROR_SIGNS = [
@@ -77,21 +77,17 @@ def save():
     except Exception as e:
         print("Save failed:", e)
 
-def check(ctx, url):
-    pg = ctx.new_page()
+def check(pg, url):
     try:
-        pg.goto(url, timeout=60000)
-        pg.wait_for_timeout(5000)
-        # Scroll to the bottom a few times to trigger any lazy-loaded quests
-        for _ in range(4):
+        pg.goto(url, timeout=45000)
+        pg.wait_for_timeout(4000)
+        for _ in range(3):
             pg.mouse.wheel(0, 2000)
-            pg.wait_for_timeout(1500)
+            pg.wait_for_timeout(1000)
         raw_lines = [l.strip() for l in pg.inner_text("body").splitlines() if len(l.strip()) > 3]
     except Exception as e:
         print("Failed:", url, e)
         return
-    finally:
-        pg.close()
 
     if looks_broken(raw_lines):
         print("Page looks broken/frozen, skipping:", url)
@@ -115,10 +111,12 @@ try:
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context()
+        # Open one tab per project, kept open and reused across cycles
+        pages = {url: ctx.new_page() for url in urls}
         while True:
             t = time.time()
             for url in urls:
-                check(ctx, url)
+                check(pages[url], url)
             if time.time() - start + EVERY > LOOP_SECONDS:
                 break
             time.sleep(max(0, EVERY - (time.time() - t)))
