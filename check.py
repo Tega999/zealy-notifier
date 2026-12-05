@@ -27,6 +27,8 @@ STATIC_JUNK = {
 JUNK_PATTERNS = [
     re.compile(r"^\d+\s*/\s*\d+$"),
     re.compile(r"^$"),
+    re.compile(r"^day\s*\d+\s*[-–—]", re.IGNORECASE),
+    re.compile(r"^unlocks?\s+in\s+\d+\s+(minute|hour|second|day)s?$", re.IGNORECASE),
 ]
 
 AD_KEYWORDS = [
