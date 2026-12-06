@@ -8,6 +8,13 @@ try:
 except Exception:
     data = {}
 
+# Remove any project no longer in ZEALY_URL (keeps seen.txt matching your current list)
+removed = [k for k in data.keys() if k not in urls]
+for k in removed:
+    del data[k]
+if removed:
+    print("Removed old projects no longer in ZEALY_URL:", removed)
+
 LOOP_SECONDS = 270
 EVERY = 15
 start = time.time()
