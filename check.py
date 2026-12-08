@@ -46,11 +46,12 @@ AD_KEYWORDS = [
 ]
 
 ERROR_SIGNS = [
-    "something went wrong", "error", "not found", "oops",
+    "something went wrong", "error", "not found",
     "try again", "unavailable", "maintenance", "please wait",
-    "loading", "no quests available", "frozen", "exceeds the free plan",
+    "loading", "frozen", "exceeds the free plan",
     "quest claiming is frozen", "upgrades the plan",
 ]
+
 
 def is_junk(line):
     low = line.strip().lower()
