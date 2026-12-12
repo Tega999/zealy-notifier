@@ -3,6 +3,7 @@ import html
 import json
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
@@ -12,10 +13,11 @@ from playwright.async_api import async_playwright
 TELEGRAM_API = "https://api.telegram.org"
 STATE_FILE = "state.json"
 REMINDER_MINUTES = 11
+LOOP_SECONDS = 270   # how long each workflow run keeps checking (~4.5 min)
+EVERY = 10           # seconds between check cycles
 
 
 def slug_from_url(url):
-    # Pull the project slug out of a link like https://zealy.io/cw/SLUG/questboard...
     parts = urlparse(url).path.strip("/").split("/")
     if len(parts) >= 2 and parts[0] == "cw":
         return parts[1]
@@ -62,18 +64,11 @@ async def fetch_questboard(browser, url, slug, semaphore):
             await page.close()
 
 
-async def fetch_all(urls_and_slugs):
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True)
-        sem = asyncio.Semaphore(4)
-        try:
-            results = await asyncio.gather(
-                *(fetch_questboard(browser, url, slug, sem) for url, slug in urls_and_slugs),
-                return_exceptions=True,
-            )
-        finally:
-            await browser.close()
-    return results
+async def fetch_all(browser, urls_and_slugs, semaphore):
+    return await asyncio.gather(
+        *(fetch_questboard(browser, url, slug, semaphore) for url, slug in urls_and_slugs),
+        return_exceptions=True,
+    )
 
 
 def flatten_quests(categories):
@@ -160,13 +155,13 @@ def try_send(token, chat_id, text, errors, context):
         return False
 
 
-def build_message(kind, project_name, quest, unlock_at=None):
+def build_message(kind, project, quest, unlock_at=None):
     name = html.escape(quest["name"])
     category = html.escape(quest["category_title"])
     reward = reward_label(quest)
     reward_line = f"\n<b>Reward:</b> {html.escape(reward)}" if reward else ""
-    link = html.escape(quest_link(project_name["slug"], quest), quote=True)
-    community = html.escape(project_name["name"])
+    link = html.escape(quest_link(project["slug"], quest), quote=True)
+    community = html.escape(project["name"])
 
     if kind == "new":
         heading = f"🆕 <b>{community} | New quest</b>"
@@ -202,7 +197,7 @@ def process_project(project, current_quests, project_state, token, chat_id, now,
                     record["new_notified"] = True
                     sent += 1
             else:
-                record["new_notified"] = True  # baseline scan, stay quiet
+                record["new_notified"] = True
 
         unlock_at = timer_unlock_at(quest, now) if quest["locked"] else None
         if unlock_at and not record.get("timer_reminded", False) and now >= unlock_at - timedelta(minutes=REMINDER_MINUTES) and now < unlock_at:
@@ -224,7 +219,30 @@ def process_project(project, current_quests, project_state, token, chat_id, now,
     return sent
 
 
-def main():
+async def run_cycle(browser, projects, state, bot_token, chat_id, semaphore):
+    now = datetime.now(timezone.utc)
+    total_sent = 0
+    results = await fetch_all(browser, [(p["url"], p["slug"]) for p in projects], semaphore)
+
+    for project, result in zip(projects, results):
+        slug = project["slug"]
+        try:
+            if isinstance(result, Exception):
+                raise result
+            quests = flatten_quests(result)
+            pstate = state["campaigns"].setdefault(slug, {})
+            errors = []
+            sent = process_project(project, quests, pstate, bot_token, chat_id, now, errors)
+            total_sent += sent
+            print(f"{slug}: {len(quests)} quests, {sent} notifications sent")
+        except Exception as e:
+            print(f"ERROR monitoring {slug}: {e}")
+
+    save_state(state)
+    return total_sent
+
+
+async def main_async():
     bot_token = os.environ["BOT_TOKEN"]
     chat_id = os.environ["CHAT_ID"]
     urls = [u for u in os.environ["ZEALY_URL"].replace(",", "\n").splitlines() if u.strip().startswith("http")]
@@ -240,37 +258,30 @@ def main():
 
     state = load_state()
     state.setdefault("campaigns", {})
-    # prune projects no longer in ZEALY_URL
     for old_slug in list(state["campaigns"].keys()):
         if old_slug not in seen_slugs:
             del state["campaigns"][old_slug]
 
-    now = datetime.now(timezone.utc)
-    errors = []
+    start = time.time()
     total_sent = 0
 
-    results = asyncio.run(fetch_all([(p["url"], p["slug"]) for p in projects]))
-
-    for project, result in zip(projects, results):
-        slug = project["slug"]
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        semaphore = asyncio.Semaphore(4)
         try:
-            if isinstance(result, Exception):
-                raise result
-            quests = flatten_quests(result)
-            pstate = state["campaigns"].setdefault(slug, {})
-            sent = process_project(project, quests, pstate, bot_token, chat_id, now, errors)
-            total_sent += sent
-            print(f"{slug}: {len(quests)} quests, {sent} notifications sent")
-        except Exception as e:
-            print(f"ERROR monitoring {slug}: {e}")
+            while True:
+                t = time.time()
+                sent = await run_cycle(browser, projects, state, bot_token, chat_id, semaphore)
+                total_sent += sent
+                if time.time() - start + EVERY > LOOP_SECONDS:
+                    break
+                elapsed = time.time() - t
+                await asyncio.sleep(max(0, EVERY - elapsed))
+        finally:
+            await browser.close()
 
-    save_state(state)
     print(f"Done. Total notifications sent: {total_sent}")
-    if errors:
-        print("Some notifications failed:")
-        for e in errors:
-            print("-", e)
 
 
 if __name__ == "__main__":
-    main()
+    main_async_result = asyncio.run(main_async())
