@@ -1,0 +1,1304 @@
+{
+  "campaigns": {
+    "neoncoonuniverse": {
+      "initialized": true,
+      "quests": {
+        "a5232873-a657-4e1b-8663-88f295023076": {
+          "name": "Follow the x account ",
+          "category_id": "8cb1cbed-766d-427a-833b-d81e3d3244f1",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "c4076ba1-1648-4ac9-b679-b6be9d4ec9bc": {
+          "name": "Hit the rocket on dexscreener ",
+          "category_id": "8cb1cbed-766d-427a-833b-d81e3d3244f1",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8d433484-8dc7-48a1-a3ce-f11f7fa5aa31": {
+          "name": "Like comment and repost on x post ",
+          "category_id": "8cb1cbed-766d-427a-833b-d81e3d3244f1",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "88d55f1e-f85f-46a5-9fe4-774d0daddf24": {
+          "name": "Make a purchase on the neoncoon website ",
+          "category_id": "8cb1cbed-766d-427a-833b-d81e3d3244f1",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
+    },
+    "foreversfam": {
+      "initialized": true,
+      "quests": {
+        "3c175018-3b22-4aee-9292-60b4c8902fe0": {
+          "name": "👨‍💻 Follow X",
+          "category_id": "e701ca01-805f-4783-92d0-c86e82e08ea4",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f49f93fd-c1e9-4dd1-8c3e-47cc8610f877": {
+          "name": "Join TG Channel 📲",
+          "category_id": "e701ca01-805f-4783-92d0-c86e82e08ea4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "88e70fb5-e072-48ca-ba10-d4df25f88be0": {
+          "name": "Join Discord ",
+          "category_id": "e701ca01-805f-4783-92d0-c86e82e08ea4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "7a350a23-e0be-4a77-9059-9544df2c31dc": {
+          "name": "Like + RT + reply",
+          "category_id": "e701ca01-805f-4783-92d0-c86e82e08ea4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f29eaa7d-f6f4-454e-a3e5-93ef6161d71e": {
+          "name": "Follow LinkedIn",
+          "category_id": "e701ca01-805f-4783-92d0-c86e82e08ea4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "2ee23708-0d4b-4797-adf3-d2df448db136": {
+          "name": "🔝 Level 1 in Zealy ",
+          "category_id": "16f02607-084c-4027-8ac4-286b92dcaa60",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "963c5432-f36c-47be-94ea-83e3ab0b1873": {
+          "name": "🔝 Level 2 in Zealy",
+          "category_id": "16f02607-084c-4027-8ac4-286b92dcaa60",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "ee460848-ed5c-497a-ad4a-c211670d6a6f": {
+          "name": "🔝 Level 3 in Zealy",
+          "category_id": "16f02607-084c-4027-8ac4-286b92dcaa60",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "2f3fecd7-1ca0-441a-a5dd-bbb43551043c": {
+          "name": "🔝 Level 4 in Zealy",
+          "category_id": "16f02607-084c-4027-8ac4-286b92dcaa60",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "3004cd90-6fd5-44dc-9f06-b15af26bb0ea": {
+          "name": "Like and RT #1",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "bef77c95-f5b1-4fda-ad41-c440338291e6": {
+          "name": "Like and RT #2",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "254bdf35-3f61-46e7-94bf-a41c07bbcbb4": {
+          "name": "Like and RT #3",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e9114da9-f599-45ba-9f8f-0762749e8a0b": {
+          "name": "Like and RT #4",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "86fcec5b-8175-4953-b566-ef7794200a6f": {
+          "name": "Like RT and comment #2",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "24dae194-0d8a-4a95-bedf-4bbf10522ea3": {
+          "name": "Like and RT #5",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "d2e14556-1e08-4beb-8aea-7e63d13c93cd": {
+          "name": "Like RT and comment #3",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "2dc7f87c-fb97-4531-808c-2b3a531ebb89": {
+          "name": "Like, RT and vote #1",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "325028db-95d2-4a80-b04c-bde7256a5576": {
+          "name": "Like and RT #6",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b9af6595-cfe3-4b50-a7fb-fccb8f07249f": {
+          "name": "Like RT and comment #4",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1cf7659b-36a3-4592-bc53-ccd6fcfbf685": {
+          "name": "Like, RT and vote #2",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1ac46ecd-7d35-457c-8a46-f26b63087da9": {
+          "name": "Like RT and comment #5",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1b9a9515-911a-4c7e-808b-0cedc68ce9bc": {
+          "name": "🧠 Tweet about our Zealy",
+          "category_id": "6746545f-0c68-4c47-ac1f-3e4126efa1eb",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "07d152e6-c256-40af-afb9-f849f84cbc73": {
+          "name": "Free XP 🎁",
+          "category_id": "ecf9fe1c-0b19-4380-97d6-f24b2e2d1d3b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "6d370789-f3b3-4380-8e16-344d7c59912b": {
+          "name": "Invite 1 friend to Forevers Zealy 👤",
+          "category_id": "b6283923-1d51-471b-a396-71ab0a41f0e4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
+    },
+    "evervalue": {
+      "initialized": true,
+      "quests": {
+        "173edd61-6f79-463b-aef1-c1ce4af456e8": {
+          "name": "How to Learn About EVA",
+          "category_id": "b7e6f8aa-eb6a-47f8-bdae-bfb96b7c763c",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b2b97efd-f6b5-42d0-8138-4057ad6b942e": {
+          "name": "Rules & Guidelines (Required)",
+          "category_id": "b7e6f8aa-eb6a-47f8-bdae-bfb96b7c763c",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "21052d1f-9061-4b89-801e-91f4a58c3fd6": {
+          "name": "Engage with Us on X (1)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "a5eb8e37-d8fe-4866-ac81-889fc74e5d05": {
+          "name": "Engage with Us on X (2)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "60d29e1a-2826-4326-a907-b212e4f85764": {
+          "name": "Engage with EVA on Discord",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "0ed014eb-332a-45d6-bc31-57b1ebc98c0f": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8d564fee-3a6a-4061-8f25-5f0a2af88c5a": {
+          "name": "Engage with EVA on Instagram (3)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "439dd34f-12b4-43a3-a293-f600cab5b821": {
+          "name": "Engage with Us on X (3)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "24663a3f-ab52-4a11-9997-399154133006": {
+          "name": "Engage with EVA on Instagram (4)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f7174bc1-6b21-4e97-af2a-9da6594b388e": {
+          "name": "Engage with Us on X (4)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "63634787-b267-4250-a12e-cc28ccf9b1e7": {
+          "name": "Engage with EVA on YouTube (1)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "6d93e16c-3d23-4c64-8e09-f1c32c537003": {
+          "name": "Engage with EVA on Instagram (5)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "0d35735b-6897-4c8b-b983-34bf9bacab14": {
+          "name": "Engage with Us on X (5)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "dbdd4984-ce55-481f-ac13-2b4d85e368f9": {
+          "name": "Engage with EVA on Instagram (2)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "781df732-5785-42b4-adb3-384c89cdf441": {
+          "name": "Engage with Us on X (6)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "424732ad-88e3-47ad-9242-b12daa028cbe": {
+          "name": "Engage with EVA on YouTube (2)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5a124209-2c3e-4565-8a1d-35eac90aabd1": {
+          "name": "Engage with Us on X (7)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "bcd5bde5-938e-45fe-94e7-cc2f3d08e522": {
+          "name": "Engage with EVA on YouTube (3)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "0efa4f38-7200-4320-9b7b-b7d1bb752603": {
+          "name": "Engage with EVA on YouTube (4)",
+          "category_id": "f74040ac-e10d-4356-b37b-d7bc629d2cb6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "75fa5257-0058-4a8f-8496-aa50fe0aec39": {
+          "name": "Engage with EVA on YouTube",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "edc7a339-5188-418a-a038-2b527d558b95": {
+          "name": "Engage with EVA on YouTube (2)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f1e0ac70-6b1b-40e3-93e2-06fc4738c596": {
+          "name": "Engage with EVA on YouTube (4)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "08414fc2-1790-434d-8713-b09827b5abbe": {
+          "name": "Engage with EVA on YouTube (3)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "9dd48e71-e2b7-4d6d-86d8-e56b3ebbf470": {
+          "name": "Engage with EVA on YouTube (5)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "dca4307d-481a-4169-a3eb-48001c721b45": {
+          "name": "Engage with EVA on YouTube (6)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e3dd9b13-329a-4980-9c32-22e250b0cbcb": {
+          "name": "Engage with EVA on YouTube (7)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "715303e5-27eb-448c-9726-a078b1bb67b5": {
+          "name": "Engage with EVA on YouTube (8)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "11560c1d-9997-43fe-a5ef-c63817b8f24f": {
+          "name": "Engage with EVA on YouTube (9)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "94d38f2a-7f67-4267-8377-154005b501ae": {
+          "name": "Engage with EVA on YouTube (10)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e24f7c46-9e61-45bb-b83e-301c40c39ac0": {
+          "name": "Engage with Us on X (1)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "247eb3a6-1f87-43e0-83ce-1078a48c2d30": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "3f9cf9db-0a33-4000-8a4d-033cc84de341": {
+          "name": "Engage with EVA on Instagram (2)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "79656b2b-5b36-4510-807f-384b0d165362": {
+          "name": "Engage with Us on X (2)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "7377846a-3ce9-4c30-8202-02b6e117684d": {
+          "name": "Paraguay through your eyes",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e4178525-bf54-4a25-be4e-aef47ed78a98": {
+          "name": "Engage with Us on X (3)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "186ff164-bb64-4661-9d86-ba76af9478e3": {
+          "name": "Engage with EVA on Instagram (3)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "a6761da1-a48c-4ffb-b603-1015b86cec7f": {
+          "name": "Engage with Us on X (4)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "aa797683-4269-4515-82a8-f608d0661434": {
+          "name": "Engage with EVA on Instagram (4)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "07499b14-5f6e-41d2-be10-2690ae4c92a0": {
+          "name": "Engage with EVA on Instagram (5)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "707f886e-c5f3-4f21-9051-22d3e0157c45": {
+          "name": "Engage with Us on X (5)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "df1276fa-1c63-4a42-98ba-98f6c0e8cc07": {
+          "name": "Engage with Us on X (6)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b02aef22-cfd5-4d19-a547-6de0e09e1f8a": {
+          "name": "Engage with EVA on Instagram (6)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "6fe98cc4-3922-4d11-8b3d-61ffb613ec2d": {
+          "name": "Engage with EVA on Instagram (7)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "9d811f9d-a6bd-4fa3-8761-d729a9bd7a19": {
+          "name": "Engage with Us on X (7)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "edc30a44-7058-4264-9eb2-44b0dfee56ec": {
+          "name": "Engage with EVA on Instagram (8)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8e2c3621-4fdc-4426-8f58-dda6ff0fc7bd": {
+          "name": "Engage with Us on X (8)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8e183409-df1e-4834-8192-ed9330ff48e1": {
+          "name": "Engage with EVA on Instagram (9)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "14122362-d9d3-4114-95f9-d027ed5d5529": {
+          "name": "Engage with Us on X (9)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "3ea52ca1-22cb-4a0d-b66c-e6f345e995ac": {
+          "name": "Engage with EVA on Instagram (10)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "4c16ba2c-2510-427b-80d1-f8a718f28b92": {
+          "name": "Engage with EVA on Instagram (11)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b1377e0d-45dc-4b5f-b236-67800204890e": {
+          "name": "Engage with Us on X (11)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b8b1d7da-99ad-438d-a096-0e6cbff97f35": {
+          "name": "Engage with EVA on Instagram (12)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "94f56291-f5f8-4c9b-9fe3-30328546e81c": {
+          "name": "Engage with Us on X (12)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "18098309-3e8d-4fb7-978e-aeb1932b9788": {
+          "name": "Engage with Us on X (13)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "58330037-fe84-4cbb-a6c5-effae3898e70": {
+          "name": "Engage with EVA on Instagram (13)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "796f4724-8d09-4eee-b798-2fdf2e1aff95": {
+          "name": "Engage with Us on X (14)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "c3fb4517-245e-4e2e-be28-c889d95b607f": {
+          "name": "Engage with EVA on Instagram (14)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "72055608-51e5-44cc-8518-59b4be053af4": {
+          "name": "Engage with Us on X (15)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "85beaa05-2849-450a-bd07-b922ca872fdb": {
+          "name": "Engage with EVA on Instagram (15)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "15d32802-5aed-4248-b628-9ddb12678231": {
+          "name": "Engage with EVA on Instagram (16)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e192aa87-d5f0-4a7c-b9d0-b224a1beb37c": {
+          "name": "Engage with Us on X (16)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1dba2ebe-83de-4257-8ae1-7d6389fbec7f": {
+          "name": "Engage with Us on X (17)",
+          "category_id": "9697ab72-56eb-4e43-8c16-8e7ce9b6d755",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "4158a139-9721-4a19-a521-0f9fe8093d9c": {
+          "name": "Engage with EVA on YouTube (1)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "503ba0f5-58cd-454b-af2c-cd5e77ba756f": {
+          "name": "Engage with EVA on YouTube (2)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "57e1922f-b2b5-420c-9e33-21a2c4b32f8e": {
+          "name": "Engage with EVA on YouTube (3)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "ad3da321-3daa-4efa-bff4-b22b1d491737": {
+          "name": "Engage with EVA on YouTube (4)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b3fd2797-1c79-4a30-b443-08b608c10e3d": {
+          "name": "Engage with EVA on YouTube (5)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "48b5984f-ea61-4b98-a81d-0c53b4971ae8": {
+          "name": "Engage with Us on X (1)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "833e896e-e7eb-445b-9a24-1357bbca915a": {
+          "name": "Engage with Us on X (2)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "6c803fb9-5333-41c5-a214-b39ee27182b6": {
+          "name": "Engage with Us on X (3)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8743a1b8-de4c-40fe-85e4-49f3fb8f8a49": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "ca631772-db76-45e0-86d9-f2fd87e8c2b3": {
+          "name": "Engage with EVA on Instagram (2)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5c583957-b058-462b-bf25-f78c5c2a33a4": {
+          "name": "Share What You Learned",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "c092ab87-18cf-46c2-b297-fff303b278b4": {
+          "name": "Engage with EVA on Instagram (3)",
+          "category_id": "5cddbc9a-b852-4c13-bc9f-be173c47e743",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1481d60a-c506-4a92-b624-ca30ea5b9ece": {
+          "name": "Engage with EVA on YouTube (1)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "d7264408-1c2f-4876-accd-c23ae7a8ebc5": {
+          "name": "Engage with EVA on YouTube (3)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "33993aa7-bbca-4ae9-a42b-247cd747ccaa": {
+          "name": "Engage with EVA on YouTube (2)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b4a709d0-cd45-431d-9d74-056d53780ec9": {
+          "name": "Engage with EVA on YouTube (4)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "2cf77b1d-47f6-4850-a502-c2bdb594b7d7": {
+          "name": "Engage with EVA on YouTube (5)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "79a0e45f-c827-4f01-ba54-368d167062ce": {
+          "name": "Engage with EVA on YouTube (6)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "d30d17ad-3662-4004-b572-2eeff7fc93ef": {
+          "name": "Engage with EVA on YouTube (7)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "9c255a60-2f42-46ee-aa98-ea02485a365c": {
+          "name": "Engage with EVA on YouTube (8)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "19b28f8c-dd3e-42e1-ac67-c36845925d10": {
+          "name": "Engage with Us on X (1) ",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "172ef093-9a46-462e-842b-0f3d54bcc159": {
+          "name": "Engage with Us on X (2)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b1687489-11ea-404c-9454-f571cefb158a": {
+          "name": "Engage with Us on X (3)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "ea548bf6-a1af-44a7-92ab-dbbddf19df05": {
+          "name": "Engage with Us on X (4)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "39be3095-37a6-417d-82c9-c14bd28fd198": {
+          "name": "Engage with Us on X (5)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "062d0b9d-f1fc-4782-9cf7-115bebbadcc7": {
+          "name": "Engage with Us on X (6)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e76d0622-8be0-43d6-b32d-ff0de2e2e87e": {
+          "name": "Engage with Us on X (7)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "123dce2e-3af4-4cde-abdc-adfde08a0625": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8a3392a2-184a-413e-a2d7-e0b0dec666e3": {
+          "name": "Engage with EVA on Instagram (2)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "cac2c010-312d-4722-8cee-f7cdf4454c2a": {
+          "name": "Shape the Future of the Discord Community",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "c387b156-9f11-478d-a506-fd5b93afe45f": {
+          "name": "Engage with EVA on Instagram (3)",
+          "category_id": "d26252cf-9548-4894-88d4-48fa6378a842",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "7cc65567-d9e0-43ba-8020-5dd40667cd46": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5024b118-5544-4e43-8282-f49c55f7b1a1": {
+          "name": "Engage with EVA on Instagram (2)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e72f197e-3137-45b5-abe3-a7dd5bd7ca6d": {
+          "name": "Engage with EVA on Instagram (3)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "a3010597-ad7c-4f09-ab92-760b7916888a": {
+          "name": "Engage with EVA on YouTube (1)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8a0e2871-bffd-46f1-b3ed-b3e0809825d7": {
+          "name": "Engage with EVA on Instagram (4)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "991bfe9e-2ac7-4cf9-8471-3ba0ba7b8f65": {
+          "name": "Engage with EVA on YouTube (2)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1d716f67-d419-4199-9966-043d0bba89e7": {
+          "name": "Engage with EVA on YouTube (3)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5cd13eaa-18a6-4c11-a960-cf907da2d3c9": {
+          "name": "Engage with Us on X (1)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "01d3c9f2-7065-4bf5-8354-4f3acc5a3165": {
+          "name": "Engage with Us on X (2)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "9bb475c4-b83f-4735-a78d-3c3aef070efc": {
+          "name": "Engage with Us on X (3)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5010687c-2c46-4d87-9594-b63754690544": {
+          "name": "Engage with Us on X (4)",
+          "category_id": "c04c4b97-c53b-4be1-8c8c-33856a483821",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "135584ee-8529-4d3d-84ac-e22a83f347d8": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "64fd4dbb-fdbe-4db8-a3fd-74654f38544a",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "35789359-415b-4340-b9b8-9b7ea941be5d": {
+          "name": "Engage with EVA on Instagram (2)",
+          "category_id": "64fd4dbb-fdbe-4db8-a3fd-74654f38544a",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "824a92eb-80b7-4eed-afb4-851ac3357fa7": {
+          "name": "Engage with Us on X (1)",
+          "category_id": "64fd4dbb-fdbe-4db8-a3fd-74654f38544a",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "45153cf3-c076-4038-a7c4-d1fd7a023d26": {
+          "name": "Engage with Us on X (2)",
+          "category_id": "64fd4dbb-fdbe-4db8-a3fd-74654f38544a",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "baaef1bf-8b8d-452e-95dc-d6264b102e27": {
+          "name": "Engage with EVA on Instagram (1)",
+          "category_id": "aff2a3bf-8cba-4ab8-b42b-aec2ff83a5c2",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e4f02d47-e9f4-4868-81a1-ddc7f3d74fa6": {
+          "name": "Engage with Us on X (1)",
+          "category_id": "aff2a3bf-8cba-4ab8-b42b-aec2ff83a5c2",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "cf9e368a-65e9-4aba-8e50-51dca517d9be": {
+          "name": "Sprint Rules & Guidelines (Required)",
+          "category_id": "26a5bd6a-7d94-4bee-b7ce-189b40b5c995",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "22652074-89dd-463e-871c-7a616fd74faa": {
+          "name": "How to Learn About EVA",
+          "category_id": "26a5bd6a-7d94-4bee-b7ce-189b40b5c995",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "3b979b69-fbb9-4690-a657-cedb9646bf89": {
+          "name": "Follow EverValue on Instagram",
+          "category_id": "26a5bd6a-7d94-4bee-b7ce-189b40b5c995",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f6cf3bde-6610-4ca3-8176-1b76d0b0eaf8": {
+          "name": "Join our Telegram",
+          "category_id": "26a5bd6a-7d94-4bee-b7ce-189b40b5c995",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "257a0e02-98c4-4171-bf44-a709d4ef67b7": {
+          "name": "Follow EverValue on X",
+          "category_id": "26a5bd6a-7d94-4bee-b7ce-189b40b5c995",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "2368bfa5-5f1e-4542-a945-ee6b43bed9ca": {
+          "name": "Join EverValue on Discord",
+          "category_id": "26a5bd6a-7d94-4bee-b7ce-189b40b5c995",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b3be7d40-46b8-4f93-9eb9-7d0846bd5423": {
+          "name": "Stay Safe, Miner!",
+          "category_id": "a412ec52-a268-4bec-8841-216d13f0e363",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5d026169-9a1c-4ef7-9d28-1ebe61481f27": {
+          "name": "Become a Newcomer!",
+          "category_id": "a412ec52-a268-4bec-8841-216d13f0e363",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "07b5cadb-555b-4e0f-9876-88af4ef5c72f": {
+          "name": "Your Favorite Sprint Activity",
+          "category_id": "9fdb383d-3014-4c37-8089-6723395ccff6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "a2e679ff-a857-4c1d-b28a-9d409f2c8ba8": {
+          "name": "Know Your EverValue!",
+          "category_id": "9fdb383d-3014-4c37-8089-6723395ccff6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "ad93ce4d-255f-4e9a-86db-cec55892771b": {
+          "name": "The Final Block",
+          "category_id": "9fdb383d-3014-4c37-8089-6723395ccff6",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
+    },
+    "rakebit": {
+      "initialized": true,
+      "quests": {
+        "dd9dd81b-2b76-4cf8-9eda-623894321afd": {
+          "name": "$250 USDT GIVEAWAY - Follow our sports page on X",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "96338d7b-3d51-43e8-84cc-3eee063c6806": {
+          "name": "Intro to Rakebit",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "957f18d3-fe8b-4e42-9f7d-4fe20e45e41b": {
+          "name": "Invite Your Crew I",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "91318aa4-5260-45ec-b765-c62e96176494": {
+          "name": "Invite Your Crew II",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b5a25ffe-45d3-4bc4-ae75-fe18470f8636": {
+          "name": "Invite Your Crew III",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "2bfc368b-2e31-4907-875a-69a99f5ccff3": {
+          "name": "Daily Bear Check-in",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "b39ba766-959e-42e7-a7d4-abfb7e555f63": {
+          "name": "Daily Raid: Like our tweets",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5f1089c5-3528-4e03-ab61-8dfc8b8b2566": {
+          "name": "Daily Raid: Like our tweets",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "c63daa46-a2b0-491a-91a8-6fc5810eda94": {
+          "name": "Daily Raid: Like our tweets",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "925855e9-4d92-4e70-8dc8-808852eb3691": {
+          "name": "Daily Raid: Like our tweets",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "9461b56a-d3e2-40e6-9e17-623063199c4d": {
+          "name": "Daily Raid: Like our tweets",
+          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
+    }
+  }
+}
