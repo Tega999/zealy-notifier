@@ -2,6 +2,7 @@ import asyncio
 import html
 import json
 import os
+import subprocess
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -13,8 +14,8 @@ from playwright.async_api import async_playwright
 TELEGRAM_API = "https://api.telegram.org"
 STATE_FILE = "state.json"
 REMINDER_MINUTES = 11
-LOOP_SECONDS = 270   # how long each workflow run keeps checking (~4.5 min)
-EVERY = 10           # seconds between check cycles
+LOOP_SECONDS = 270
+EVERY = 10
 
 
 def slug_from_url(url):
@@ -22,6 +23,46 @@ def slug_from_url(url):
     if len(parts) >= 2 and parts[0] == "cw":
         return parts[1]
     return url
+
+
+def git_sync_pull():
+    """Pull the latest committed state from origin before reading the local file,
+    so an overlapping run doesn't work from a stale snapshot."""
+    try:
+        subprocess.run(
+            ["git", "pull", "--rebase", "--autostash"],
+            check=False, timeout=20,
+            capture_output=True, text=True,
+        )
+    except Exception as e:
+        print("git sync pull failed (continuing with local file):", e)
+
+
+def git_commit_and_push():
+    """Commit and push state.json immediately, retrying briefly on conflict."""
+    try:
+        subprocess.run(["git", "add", STATE_FILE], check=False, timeout=10)
+        commit = subprocess.run(
+            ["git", "commit", "-m", "update"],
+            check=False, timeout=10, capture_output=True, text=True,
+        )
+        if "nothing to commit" in (commit.stdout + commit.stderr):
+            return
+        for attempt in range(3):
+            pull = subprocess.run(
+                ["git", "pull", "--rebase", "--autostash"],
+                check=False, timeout=20, capture_output=True, text=True,
+            )
+            push = subprocess.run(
+                ["git", "push"], check=False, timeout=20, capture_output=True, text=True,
+            )
+            if push.returncode == 0:
+                return
+            print(f"Push attempt {attempt + 1} failed, retrying:", push.stderr[-300:])
+            time.sleep(2 + attempt * 2)
+        print("Push failed after retries; next cycle will retry again.")
+    except Exception as e:
+        print("Commit/push failed:", e)
 
 
 def load_state():
@@ -219,7 +260,12 @@ def process_project(project, current_quests, project_state, token, chat_id, now,
     return sent
 
 
-async def run_cycle(browser, projects, state, bot_token, chat_id, semaphore):
+async def run_cycle(browser, projects, bot_token, chat_id, semaphore):
+    # Re-sync with the latest committed state right before each cycle.
+    git_sync_pull()
+    state = load_state()
+    state.setdefault("campaigns", {})
+
     now = datetime.now(timezone.utc)
     total_sent = 0
     results = await fetch_all(browser, [(p["url"], p["slug"]) for p in projects], semaphore)
@@ -239,6 +285,10 @@ async def run_cycle(browser, projects, state, bot_token, chat_id, semaphore):
             print(f"ERROR monitoring {slug}: {e}")
 
     save_state(state)
+    # Commit + push immediately after this cycle, so the NEXT cycle (in this
+    # run or an overlapping one) sees the update right away instead of
+    # waiting until the whole workflow run ends.
+    git_commit_and_push()
     return total_sent
 
 
@@ -256,11 +306,15 @@ async def main_async():
         seen_slugs.add(slug)
         projects.append({"url": u.strip(), "slug": slug, "name": slug})
 
+    # One-time prune of projects no longer in ZEALY_URL, synced first.
+    git_sync_pull()
     state = load_state()
     state.setdefault("campaigns", {})
     for old_slug in list(state["campaigns"].keys()):
         if old_slug not in seen_slugs:
             del state["campaigns"][old_slug]
+    save_state(state)
+    git_commit_and_push()
 
     start = time.time()
     total_sent = 0
@@ -271,7 +325,7 @@ async def main_async():
         try:
             while True:
                 t = time.time()
-                sent = await run_cycle(browser, projects, state, bot_token, chat_id, semaphore)
+                sent = await run_cycle(browser, projects, bot_token, chat_id, semaphore)
                 total_sent += sent
                 if time.time() - start + EVERY > LOOP_SECONDS:
                     break
@@ -284,4 +338,4 @@ async def main_async():
 
 
 if __name__ == "__main__":
-    main_async_result = asyncio.run(main_async())
+    asyncio.run(main_async())
