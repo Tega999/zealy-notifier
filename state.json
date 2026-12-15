@@ -162,14 +162,6 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
-        },
-        "aa532025-6d86-467b-b154-61d5e8ada3c5": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
         }
       }
     },
