@@ -445,6 +445,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "5d6fd1db-0759-40af-bbea-873a2393b665": {
+          "name": "Like RT and comment #5",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "1b9a9515-911a-4c7e-808b-0cedc68ce9bc": {
           "name": "🧠 Tweet about our Zealy",
           "category_id": "6746545f-0c68-4c47-ac1f-3e4126efa1eb",
