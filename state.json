@@ -460,6 +460,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "66583146-f987-4173-b8e8-7abe8b1808b5": {
+          "name": "Invite 2 friends to Forevers Zealy 👤",
+          "category_id": "b6283923-1d51-471b-a396-71ab0a41f0e4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
