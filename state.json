@@ -341,6 +341,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "b5fdda0a-e110-477e-bd8f-ac109ea934cb": {
+          "name": "Like and RT #7",
+          "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "bef77c95-f5b1-4fda-ad41-c440338291e6": {
           "name": "Like and RT #2",
           "category_id": "f29bcdf3-4838-4e0b-8566-2240dafa628b",
