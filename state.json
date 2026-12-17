@@ -232,6 +232,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "3abaf5c4-3523-4f13-a23c-011e53f4fa7d": {
+          "name": "Stay connected to OopsIWon",
+          "category_id": "0fc51fc6-c48a-4406-a1ee-46b65000f4d5",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "e924e8fd-c8b1-462c-bf3a-a743e90d86ae": {
           "name": "Spread the word about our sprint ",
           "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
