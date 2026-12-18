@@ -59,14 +59,6 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
-        "b39ba766-959e-42e7-a7d4-abfb7e555f63": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "5f1089c5-3528-4e03-ab61-8dfc8b8b2566": {
           "name": "Daily Raid: Like our tweets",
           "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
