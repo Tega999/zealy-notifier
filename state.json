@@ -3,46 +3,6 @@
     "rakebit": {
       "initialized": true,
       "quests": {
-        "96338d7b-3d51-43e8-84cc-3eee063c6806": {
-          "name": "Intro to Rakebit",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": false,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "957f18d3-fe8b-4e42-9f7d-4fe20e45e41b": {
-          "name": "Invite Your Crew I",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": false,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "91318aa4-5260-45ec-b765-c62e96176494": {
-          "name": "Invite Your Crew II",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": false,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "b5a25ffe-45d3-4bc4-ae75-fe18470f8636": {
-          "name": "Invite Your Crew III",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": false,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "2bfc368b-2e31-4907-875a-69a99f5ccff3": {
-          "name": "Daily Bear Check-in",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "c63daa46-a2b0-491a-91a8-6fc5810eda94": {
           "name": "Daily Raid: Like our tweets",
           "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
