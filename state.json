@@ -3,22 +3,6 @@
     "rakebit": {
       "initialized": true,
       "quests": {
-        "4dea992a-3f78-42e3-9a08-8daa65802c79": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "9034ab46-4ef6-4325-a9e0-de9ea1f3ae0c": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "f7e87753-5aa3-4506-ab80-23d2d32bca1e": {
           "name": "Daily Raid: Like our tweets",
           "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
