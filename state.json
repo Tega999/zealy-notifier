@@ -2,56 +2,7 @@
   "campaigns": {
     "rakebit": {
       "initialized": true,
-      "quests": {
-        "f7e87753-5aa3-4506-ab80-23d2d32bca1e": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "bbfe1c64-082a-4415-845b-7b5257807c3d": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "f9268698-a620-4aa7-96f4-469f692a46fd": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "d5b2215b-260b-4b4e-9d59-e4ea1f84d7f2": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "432c56cc-eda4-4713-a0bd-57925d3e071b": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "83b7a5a8-5205-46bf-9abb-d4e5870bfcf2": {
-          "name": "Daily Raid: Like our tweets",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        }
-      }
+      "quests": {}
     },
     "oppsiwon": {
       "initialized": true,
