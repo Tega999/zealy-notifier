@@ -3,14 +3,6 @@
     "rakebit": {
       "initialized": true,
       "quests": {
-        "dd9dd81b-2b76-4cf8-9eda-623894321afd": {
-          "name": "$250 USDT GIVEAWAY - Follow our sports page on X",
-          "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
-          "locked": false,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "96338d7b-3d51-43e8-84cc-3eee063c6806": {
           "name": "Intro to Rakebit",
           "category_id": "10f9b092-b82d-4d6c-bf59-4ad9f98507cd",
