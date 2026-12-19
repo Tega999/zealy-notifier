@@ -323,6 +323,14 @@
           "new_notified": false,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "3b6dfad1-f3cc-4033-91d1-175029d1ac26": {
+          "name": "Visit the Penguindor Website 🌐",
+          "category_id": "d9d9db6c-f122-4900-afd3-18ae742b8a23",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
