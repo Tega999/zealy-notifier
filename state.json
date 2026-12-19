@@ -339,6 +339,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "c346e911-be71-4837-8b6c-cd5bfb6e5ea5": {
+          "name": "Follow Penguindor on TikTok 🎵",
+          "category_id": "d9d9db6c-f122-4900-afd3-18ae742b8a23",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
