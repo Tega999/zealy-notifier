@@ -315,6 +315,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "d48b9085-3f98-4d15-858e-bdc8d05dc3ae": {
+          "name": "Download the Penguindor App 📲",
+          "category_id": "d9d9db6c-f122-4900-afd3-18ae742b8a23",
+          "locked": true,
+          "new_notified": false,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
