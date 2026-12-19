@@ -331,6 +331,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "68681fd7-d6b1-4749-b5cf-2fe7e472c184": {
+          "name": "Follow Penguindor on Instagram 📸",
+          "category_id": "d9d9db6c-f122-4900-afd3-18ae742b8a23",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
