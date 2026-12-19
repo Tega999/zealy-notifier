@@ -355,6 +355,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "f5d22ecd-13bc-42ff-9bc0-a62db658b6ed": {
+          "name": "Register on the FOREVERS Website 💙",
+          "category_id": "4552db64-fcc4-4f32-84fc-4162097831db",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
