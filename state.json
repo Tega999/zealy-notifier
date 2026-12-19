@@ -371,6 +371,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "32ac4bc6-ae44-4eaf-8622-fc0829951adc": {
+          "name": "Buy $25 Worth of $FRVRS on WEEX 💙",
+          "category_id": "4552db64-fcc4-4f32-84fc-4162097831db",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
