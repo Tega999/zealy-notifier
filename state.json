@@ -31,14 +31,6 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
-        "e924e8fd-c8b1-462c-bf3a-a743e90d86ae": {
-          "name": "Spread the word about our sprint ",
-          "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "1f289b40-4a03-438e-95f9-78c15a7bc643": {
           "name": "Like & Comment on Our X Posts",
           "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
