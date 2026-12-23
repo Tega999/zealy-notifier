@@ -34,6 +34,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "cec06055-074b-4f62-8f34-1b0aae2bbf38": {
+          "name": "Tell your friends about OopsIWon",
+          "category_id": "077e2c70-d7af-4534-8b70-ccf5fd3344ab",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
