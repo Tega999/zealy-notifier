@@ -7,14 +7,6 @@
     "oppsiwon": {
       "initialized": true,
       "quests": {
-        "e84a17c8-4367-4ae7-8b78-4084b4005ac9": {
-          "name": "Follow OopsIWon on X ",
-          "category_id": "0fc51fc6-c48a-4406-a1ee-46b65000f4d5",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "324524f0-fced-4054-9302-66f3ba4e1666": {
           "name": "Join our discord ",
           "category_id": "0fc51fc6-c48a-4406-a1ee-46b65000f4d5",
@@ -31,14 +23,6 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
-        "ddd0f729-780c-4b8b-badb-46f1f796bded": {
-          "name": "Let OopsIWon Fly through you",
-          "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "1f289b40-4a03-438e-95f9-78c15a7bc643": {
           "name": "Like & Comment on Our X Posts",
           "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
@@ -50,14 +34,6 @@
         "d1af5875-aef1-4255-a16c-f7fab5b2e9a2": {
           "name": "Engage on Sprint post ",
           "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
-        "cec06055-074b-4f62-8f34-1b0aae2bbf38": {
-          "name": "Tell your friends about OopsIWon",
-          "category_id": "077e2c70-d7af-4534-8b70-ccf5fd3344ab",
           "locked": true,
           "new_notified": true,
           "timer_reminded": false,
