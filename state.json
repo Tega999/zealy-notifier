@@ -3,6 +3,14 @@
     "oppsiwon": {
       "initialized": true,
       "quests": {
+        "e84a17c8-4367-4ae7-8b78-4084b4005ac9": {
+          "name": "Follow OopsIWon on X ",
+          "category_id": "0fc51fc6-c48a-4406-a1ee-46b65000f4d5",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "324524f0-fced-4054-9302-66f3ba4e1666": {
           "name": "Join our discord ",
           "category_id": "0fc51fc6-c48a-4406-a1ee-46b65000f4d5",
