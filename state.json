@@ -28,6 +28,27 @@
           "unlock_notified": false
         }
       }
+    },
+    "imperfect": {
+      "initialized": true,
+      "quests": {
+        "85ce3961-2b3e-44c3-838d-6d9f5f85f682": {
+          "name": "Follow the x account ",
+          "category_id": "9aac4d3e-5f18-4751-b5dd-3cf8d876c3c0",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "84ce8469-c06b-4a6b-846f-abab23b9795c": {
+          "name": "Join tg",
+          "category_id": "9aac4d3e-5f18-4751-b5dd-3cf8d876c3c0",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
     }
   }
 }
