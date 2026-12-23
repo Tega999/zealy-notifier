@@ -35,6 +35,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "1b12bbc8-b5f4-41f0-88ea-95254e47c0dc": {
+          "name": "Engage on X post and and Discord Announcement ",
+          "category_id": "d325c14b-258e-49e7-8b3f-cc8e9672a37c",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "cec06055-074b-4f62-8f34-1b0aae2bbf38": {
           "name": "Tell your friends about OopsIWon",
           "category_id": "077e2c70-d7af-4534-8b70-ccf5fd3344ab",
