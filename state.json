@@ -71,6 +71,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "571c1407-21da-40b0-92b4-ba81fea0db8b": {
+          "name": "Invite one person to the tg ",
+          "category_id": "ad361011-bd81-4b1b-84ac-c1dfa326d062",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     }
