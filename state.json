@@ -52,6 +52,19 @@
           "unlock_notified": false
         }
       }
+    },
+    "imperfectcto": {
+      "initialized": true,
+      "quests": {
+        "f826a301-74f9-488c-9909-7fb4ecf0f92a": {
+          "name": "Engage the x post ",
+          "category_id": "ad361011-bd81-4b1b-84ac-c1dfa326d062",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
     }
   }
 }
