@@ -87,6 +87,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "30938197-df68-4961-aaac-e46f132b74fe": {
+          "name": "Invite one person to follow the x account",
+          "category_id": "ad361011-bd81-4b1b-84ac-c1dfa326d062",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     }
