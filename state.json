@@ -95,6 +95,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "068ff64c-373e-4cb7-ab17-077804867d75": {
+          "name": "Hit the rocket on dexscreener ",
+          "category_id": "ad361011-bd81-4b1b-84ac-c1dfa326d062",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     }
