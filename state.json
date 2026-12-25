@@ -1,3 +1,193 @@
 {
-  "campaigns": {}
+  "campaigns": {
+    "takefunded": {
+      "initialized": true,
+      "quests": {
+        "1bf35277-004a-4920-ba31-f672acb7b4fb": {
+          "name": "👨‍💻 Follow X ",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "62371904-357b-4083-8c6a-471e50edbd0a": {
+          "name": "Join Discord",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "499cb8c9-69e6-4c8a-9d39-baa33ad092cc": {
+          "name": "Join TG Channel 📲",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "03a77ab9-8a1f-4d2b-ad5e-1190aa66373e": {
+          "name": "Join TG Chat 📲 ",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1773e144-c674-44b3-8f58-81896d25b344": {
+          "name": "Follow TakeFunded on Instagram 📸",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5cf5a559-b499-4728-9a94-94f65947247a": {
+          "name": "Follow TakeFunded on Instagram with screenshot📸",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "5592998d-03e9-4f01-a064-dad1b61519cc": {
+          "name": "Like + RT + Comment",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "12785499-0f1a-4095-a8ae-104d68922689": {
+          "name": "Like + RT",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f80209c6-dacf-48c1-aa35-de44e7be5c1b": {
+          "name": "Like + RT #2",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "3655c7f5-36af-4fc6-af15-9888f3595a54": {
+          "name": "Like + RT #3",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "857670c4-b27d-44f8-b374-0f99f72b5abf": {
+          "name": "Like + RT #4",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "ad30284e-9c75-41d3-a615-6b7bed4be5e1": {
+          "name": "Like + RT +comment #3",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "47f5efac-2b75-4ecb-a43b-9e133ea0d38f": {
+          "name": "Like + RT #5",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "8a240a30-2cba-4987-bc8f-146690cb30e2": {
+          "name": "Like + RT +comment #2",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "32cf8951-66ce-41d5-b8bd-846b3cc02860": {
+          "name": "Like + RT #6",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "7f76bde5-7ac9-4166-88ec-724f0e3b6fa2": {
+          "name": "Like + RT #7",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "216268dd-2c2b-458e-b068-8a75519e711a": {
+          "name": "Like + RT #8",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "7f7eba89-06be-47bd-a969-358378ab781c": {
+          "name": "Like + RT #9",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "a47462a8-d3a9-47ab-848e-777124afef19": {
+          "name": "Level 1 in Zealy",
+          "category_id": "964c15cb-5cd3-48fd-9c2a-c79e6fab5a0f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "693e04ca-47b2-4e90-94f7-31adea5af7a0": {
+          "name": "Level 2 in Zealy",
+          "category_id": "964c15cb-5cd3-48fd-9c2a-c79e6fab5a0f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "dd004374-c8c0-4404-b7db-36c926206fd5": {
+          "name": "FREE XP",
+          "category_id": "fb0452e1-4477-4abd-9dcc-603f1f8107a2",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "4c20bb39-cd27-4fae-9173-22ff89c858d0": {
+          "name": "Invite 1 friend to Zealy 👤",
+          "category_id": "f9f159bd-2e10-4c1d-8b37-9f3413ded00c",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e5c76beb-3b1a-4139-a8fe-d2fcfa511692": {
+          "name": "Invite 2 friends to Zealy 👤",
+          "category_id": "f9f159bd-2e10-4c1d-8b37-9f3413ded00c",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
+    }
+  }
 }
