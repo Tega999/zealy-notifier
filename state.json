@@ -50,6 +50,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "face8591-1c1c-4736-aabb-a70104df43a0": {
+          "name": "FINAL TASK",
+          "category_id": "6b291710-50d4-454b-834a-521131a177b7",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
