@@ -188,6 +188,43 @@
           "unlock_notified": false
         }
       }
+    },
+    "liquidmanzana": {
+      "initialized": true,
+      "quests": {
+        "27c372b8-ff69-4fbd-b1d2-7dfbe1da32b4": {
+          "name": "Follow LiquidManzana on Facebook",
+          "category_id": "b7017421-ee39-46ef-95e8-ab1425718fe5",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "f42a3c4f-5ec9-4987-a085-82d5ce009640": {
+          "name": "Facebook Daily Engagement",
+          "category_id": "2cd9c18a-917f-4396-8f01-d39952a2aae7",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "cedd3d1d-3182-4a61-bf61-50db9cfae46f": {
+          "name": "Day 6 - X Engagement",
+          "category_id": "2cd9c18a-917f-4396-8f01-d39952a2aae7",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "7d7073df-c3bd-4465-863b-fa97fabe461c": {
+          "name": "Day 7 - X Engagement",
+          "category_id": "2cd9c18a-917f-4396-8f01-d39952a2aae7",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
     }
   }
 }
