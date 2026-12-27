@@ -209,6 +209,67 @@
           "unlock_notified": false
         }
       }
+    },
+    "kalecosystem": {
+      "initialized": true,
+      "quests": {
+        "444b5ef9-9c7d-4136-a864-3690d2564580": {
+          "name": "First steps on Base",
+          "category_id": "565a2acb-f866-486c-8c71-dbf6aae3e80d",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "1f8b9c5e-e5c9-49a5-82e8-f4a24650b5fe": {
+          "name": "Follow us on x",
+          "category_id": "565a2acb-f866-486c-8c71-dbf6aae3e80d",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "d2a770b6-4da6-4939-ab59-b5a4ad70321b": {
+          "name": "Explore our website",
+          "category_id": "565a2acb-f866-486c-8c71-dbf6aae3e80d",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "e7ec760a-a846-4cfc-aad4-6633a1452066": {
+          "name": "Follow us on X 2",
+          "category_id": "565a2acb-f866-486c-8c71-dbf6aae3e80d",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "a5ad1dbd-1ee5-4ffe-a629-71e403049061": {
+          "name": "Join our Telegram community ",
+          "category_id": "565a2acb-f866-486c-8c71-dbf6aae3e80d",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "142a6caf-1c44-40ed-a4fe-11e3111e608d": {
+          "name": "Join our Telegram Chat",
+          "category_id": "565a2acb-f866-486c-8c71-dbf6aae3e80d",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "229d628c-5b89-4878-bc24-15464edbebec": {
+          "name": "Engage on our socials",
+          "category_id": "f84c8c32-6a54-48ab-a740-0acdb93df66e",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
     }
   }
 }
