@@ -286,6 +286,10 @@
           "unlock_notified": false
         }
       }
+    },
+    "liquidacre": {
+      "initialized": true,
+      "quests": {}
     }
   }
 }
