@@ -147,6 +147,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "7fe612b5-a129-4114-9e46-9dcec50abed0": {
+          "name": "Like + RT #10",
+          "category_id": "0b4ed9e2-52a8-48ee-991f-6a468a55a35f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "a47462a8-d3a9-47ab-848e-777124afef19": {
           "name": "Level 1 in Zealy",
           "category_id": "964c15cb-5cd3-48fd-9c2a-c79e6fab5a0f",
