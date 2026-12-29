@@ -231,6 +231,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "08731ca1-4d56-4dc1-aca8-e0b26debf672": {
+          "name": "Day 10 - X Engagement",
+          "category_id": "2cd9c18a-917f-4396-8f01-d39952a2aae7",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
