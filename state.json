@@ -353,6 +353,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "358a69b6-7d41-4758-8061-31b0c8d4066c": {
+          "name": "Day 7 - X Engagement",
+          "category_id": "b8898acd-0173-4cd3-97ea-20e3125e50de",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     }
