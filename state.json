@@ -289,7 +289,32 @@
     },
     "liquidacre": {
       "initialized": true,
-      "quests": {}
+      "quests": {
+        "915748a6-535f-4727-87de-ce8b9c2662cd": {
+          "name": "Invite your friends",
+          "category_id": "bde0ba00-7a08-4654-8886-6ffbcb52d7f4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "6ae2714b-f750-432d-bbb6-1dfb6ea3bb3c": {
+          "name": "Follow LiquidAcre on X",
+          "category_id": "bde0ba00-7a08-4654-8886-6ffbcb52d7f4",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
+        "9770f858-d9df-4193-91ef-081de8a744da": {
+          "name": "Day 1 - X Engagement",
+          "category_id": "b8898acd-0173-4cd3-97ea-20e3125e50de",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
     }
   }
 }
