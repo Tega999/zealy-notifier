@@ -289,7 +289,16 @@
     },
     "liquidacre": {
       "initialized": true,
-      "quests": {}
+      "quests": {
+        "c9125ba9-2f72-442b-938a-a05fc25a6bcb": {
+          "name": "Day 1 - X Engagement",
+          "category_id": "b8898acd-0173-4cd3-97ea-20e3125e50de",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        }
+      }
     }
   }
 }
