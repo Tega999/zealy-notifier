@@ -211,6 +211,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "ee08baa1-6c4c-4780-929e-560a1a5fcd34": {
+          "name": "Invite 3 friends to Zealy 👤",
+          "category_id": "f9f159bd-2e10-4c1d-8b37-9f3413ded00c",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "72071371-7368-4982-bd7f-6e91c7ee052c": {
           "name": "Post about TakeFunded on X",
           "category_id": "f93bad23-6b09-4786-b2d4-a3f59c1b7bd1",
