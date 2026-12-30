@@ -195,6 +195,14 @@
           "timer_reminded": false,
           "unlock_notified": false
         },
+        "9c33b1f7-b6b5-4bdb-88cc-a4e16abf39fd": {
+          "name": "Level 4 in Zealy",
+          "category_id": "964c15cb-5cd3-48fd-9c2a-c79e6fab5a0f",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
+        },
         "dd004374-c8c0-4404-b7db-36c926206fd5": {
           "name": "FREE XP",
           "category_id": "fb0452e1-4477-4abd-9dcc-603f1f8107a2",
