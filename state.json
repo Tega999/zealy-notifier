@@ -202,6 +202,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "72071371-7368-4982-bd7f-6e91c7ee052c": {
+          "name": "Post about TakeFunded on X",
+          "category_id": "f93bad23-6b09-4786-b2d4-a3f59c1b7bd1",
+          "locked": true,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
