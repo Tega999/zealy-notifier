@@ -208,14 +208,6 @@
     "liquidmanzana": {
       "initialized": true,
       "quests": {
-        "f4e94047-6162-44bf-a187-fc7af37d18cd": {
-          "name": "Invite Your Friends",
-          "category_id": "b7017421-ee39-46ef-95e8-ab1425718fe5",
-          "locked": true,
-          "new_notified": true,
-          "timer_reminded": false,
-          "unlock_notified": false
-        },
         "27c372b8-ff69-4fbd-b1d2-7dfbe1da32b4": {
           "name": "Follow LiquidManzana on Facebook",
           "category_id": "b7017421-ee39-46ef-95e8-ab1425718fe5",
