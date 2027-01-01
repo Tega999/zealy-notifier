@@ -340,6 +340,14 @@
           "new_notified": true,
           "timer_reminded": false,
           "unlock_notified": false
+        },
+        "8f6d901f-877c-43c0-8048-ab6cc9550db5": {
+          "name": "Engage with our socials",
+          "category_id": "f84c8c32-6a54-48ab-a740-0acdb93df66e",
+          "locked": false,
+          "new_notified": true,
+          "timer_reminded": false,
+          "unlock_notified": false
         }
       }
     },
